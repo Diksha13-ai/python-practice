@@ -2,7 +2,6 @@
 # it is container which can contain all type of data int , float , string 
 #  
 
-
 list =[1,2,3,12,4,5,6,7]
 
 # add ele 
