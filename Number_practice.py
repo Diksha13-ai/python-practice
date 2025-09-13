@@ -4,6 +4,7 @@ if n%2 == 0:
     print("Even")
 else:
     print("Odd")
+    
 
 # # number is prime 
 n = 10

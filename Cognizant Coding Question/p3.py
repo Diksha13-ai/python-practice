@@ -1,0 +1,33 @@
+# Problem Statement – FOE college wants to recognize the department which has succeeded in getting the maximum
+#  number of placements for this academic year. The departments that have participated in the recruitment drive are
+#  CSE,ECE, MECH. Help the college find the department getting maximum placements. Check for all the possible
+#  output given in the sample snapshot
+#  Note : If any input is negative, the output should be “Input is Invalid”.  If all department has equal number of
+#  placements, the output should be “None of the department has got the highest placement”.
+
+#  Sample Input 1:
+#  Enter the no of students placed in CSE:90
+#  Enter the no of students placed in ECE:45
+#  Enter the no of students placed in MECH:70
+
+#  Sample Output 1:
+#  Highest placement
+#  CSE
+
+cse = int(input("Enter the no of students placed in CSE: "))
+ece = int(input("Enter the no of students placed in ECE: "))
+mech = int(input("Enter the no of students placed in MECH : "))
+
+if(cse < 0 or ece < 0 or mech <0):
+    print("Input is Invalid")
+elif(cse == ece and ece == mech):
+    print("None of the department has got the highest placement")
+elif(cse > ece and cse > mech):
+    print("Highest Placement ")
+    print("CSE")
+elif (ece > mech):
+    print("Highest placement ")
+    print("ECE")
+else:
+     print("Highest placement ")
+     print("MECH")
